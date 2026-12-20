@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>Label</key>
-	<string>io.github.edwin-ni.miclock</string>
+	<string>io.github.edwin-ni.mic-lock</string>
 	<key>ProgramArguments</key>
 	<array>
 		<string>@BINARY@</string>

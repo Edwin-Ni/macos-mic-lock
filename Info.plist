@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleIdentifier</key>
-	<string>io.github.edwin-ni.miclock</string>
+	<string>io.github.edwin-ni.mic-lock</string>
 	<key>CFBundleName</key>
-	<string>miclock</string>
+	<string>mic-lock</string>
 	<key>CFBundleShortVersionString</key>
 	<string>1.0.0</string>
 </dict>

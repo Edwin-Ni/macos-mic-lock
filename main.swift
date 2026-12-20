@@ -1,4 +1,4 @@
-// miclock: keeps the Mac's built-in microphone as the default input device.
+// mic-lock: keeps the Mac's built-in microphone as the default input device.
 //
 // Sleeps until Core Audio reports a change. It never opens an audio stream,
 // so it cannot hear anything and needs no microphone permission.
@@ -8,7 +8,7 @@ import Dispatch
 
 let builtInMicUID = "BuiltInMicrophoneDevice"
 let systemObject = AudioObjectID(kAudioObjectSystemObject)
-let queue = DispatchQueue(label: "miclock")
+let queue = DispatchQueue(label: "mic-lock")
 
 // If another app keeps changing the input, correct it at most this often
 // rather than spinning the CPU in a tug of war.
