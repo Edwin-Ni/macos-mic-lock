@@ -1,4 +1,4 @@
-# miclock
+# macOs mic lock
 
 Keeps your MacBook's built-in microphone as the default input, so connecting
 AirPods doesn't drop them into low-quality audio.
