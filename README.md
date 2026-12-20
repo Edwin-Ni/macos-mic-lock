@@ -1,11 +1,11 @@
-# macOs mic lock
+# macOS mic lock
 
 Keeps your MacBook's built-in microphone as the default input, so connecting
 AirPods doesn't drop them into low-quality audio.
 
 Bluetooth headphones can't play high-quality audio while their microphone is in
-use. macOS likes to select that microphone when they connect. miclock switches
-the input straight back and leaves the output alone.
+use. macOS likes to select that microphone when they connect. mic-lock switches
+the input straight back and leaves the output alone. Stays running even after restarting
 
 ## Install
 
